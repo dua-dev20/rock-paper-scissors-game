@@ -20,7 +20,7 @@ Rock beats scissors, scissors beats paper, and paper beats rock. If both players
 
 ## How to Run
 
-The code is in the notebook file AI_Lab_Project.ipynb.
+The code is in the notebook file AI_Lab_Project.ipynb and uploaded it to Google Colab.
 
 1. Open the file on GitHub and click the "Open in Colab" button at the top, or download it and upload it to Google Colab.
 2. Click Run all.
