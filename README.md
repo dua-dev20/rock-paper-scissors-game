@@ -1,6 +1,6 @@
 # Rock-Paper-Scissors-Game
  
-A command-line Rock,Paper,Scissors game written in Python as an Artificial Intelligence Lab project. You play against the computer, and the game keeps track of wins, losses and draws round by round.
+A command-line Rock Paper Scissors game written in Python as an Artificial Intelligence Lab project. You play against the computer, and the game keeps track of wins, losses and draws round by round.
 
 ## About the Project
 
